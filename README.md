@@ -1,6 +1,6 @@
 # Race strategy from real F1 lap data
 
-[Open the interactive dashboard](dashboard/index.html) · [View operational readiness](OPERATIONAL_READINESS.md)
+[Open the interactive dashboard](https://harshsinha-labs.github.io/f1-race-strategy-analysis/dashboard/) · [View operational readiness](OPERATIONAL_READINESS.md)
 
 **Portfolio scope:** This is a reproducible offline research/demo project. Its operational deployment gate remains **NO-GO**; the project-specific reasons and evidence limits are documented below and in `OPERATIONAL_READINESS.md`.
 
